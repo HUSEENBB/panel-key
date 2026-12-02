@@ -1,0 +1,14 @@
+{
+  "admins": [],
+  "keys": {
+    "KEY-45EB6A1C": {
+      "max_devices": 1,
+      "duration_days": 1,
+      "created_at": 1796229589,
+      "expires_at": 1796315989,
+      "active": true,
+      "created_by": 1454246526,
+      "devices": []
+    }
+  }
+}
