@@ -9,6 +9,15 @@
       "active": true,
       "created_by": 1454246526,
       "devices": []
+    },
+    "KEY-5E25C439": {
+      "max_devices": 1,
+      "duration_days": 7,
+      "created_at": 1797154445,
+      "expires_at": 1797759245,
+      "active": true,
+      "created_by": 1454246526,
+      "devices": []
     }
   }
 }
