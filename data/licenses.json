@@ -9,6 +9,15 @@
       "active": true,
       "created_by": 1454246526,
       "devices": []
+    },
+    "@Qr7im": {
+      "max_devices": 100,
+      "duration_days": 1,
+      "created_at": 1797295248,
+      "expires_at": 1797381648,
+      "active": true,
+      "created_by": 1454246526,
+      "devices": []
     }
   }
 }
